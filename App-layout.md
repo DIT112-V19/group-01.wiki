@@ -1,0 +1,4 @@
+FR: the app responds to inputs of the user.
+
+NFR: the app's reliability (functioning without crashing) is superior than 99.9%
+NFR: the app's layout is clear and organized.
